@@ -48,25 +48,22 @@ Aplikasi ini memiliki pembagian hak akses (**Role-based Access**) untuk **User**
 
 ### 1. Halaman Utama (Katalog User)
 *(Menampilkan daftar produk dengan desain Green UI)*
-![Halaman Utama Katalog](<img width="1858" height="835" alt="image" src="https://github.com/user-attachments/assets/23450439-ed33-4374-b670-7dc325670313" />
+![Halaman Utama Katalog] <img width="1858" height="835" alt="image" src="https://github.com/user-attachments/assets/23450439-ed33-4374-b670-7dc325670313" />
 
-)
 
 ---
 
 ### 2. Halaman Detail Produk & Komentar
 *(Menampilkan detail produk dan interaksi komentar antara User dan Admin)*
-![Halaman Detail dan Komentar](<img width="1316" height="841" alt="image" src="https://github.com/user-attachments/assets/6d10e74d-d2aa-4374-aa42-ef79fd6e5249" />
+![Halaman Detail dan Komentar] <img width="1316" height="841" alt="image" src="https://github.com/user-attachments/assets/6d10e74d-d2aa-4374-aa42-ef79fd6e5249" />
 
-)
 
 ---
 
 ### 3. Halaman Panel Admin (Kelola Produk)
 *(Tabel data produk lengkap dengan fitur Tambah, Edit, dan Hapus)*
-![Halaman Panel Admin](<img width="1661" height="765" alt="image" src="https://github.com/user-attachments/assets/dea205c0-308a-4f99-9c71-603005320e38" />
+![Halaman Panel Admin] <img width="1661" height="765" alt="image" src="https://github.com/user-attachments/assets/dea205c0-308a-4f99-9c71-603005320e38" />
 
-)
 
 ---
 
