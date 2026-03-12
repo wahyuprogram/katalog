@@ -44,6 +44,30 @@ Aplikasi ini memiliki pembagian hak akses (**Role-based Access**) untuk **User**
 
 ---
 
+## 📸 Preview Aplikasi
+
+### 1. Halaman Utama (Katalog User)
+*(Menampilkan daftar produk dengan desain Green UI)*
+![Halaman Utama Katalog](<img width="929" height="418" alt="image" src="https://github.com/user-attachments/assets/bb3986a9-ff61-4108-920b-712eaf0ca8bb" />
+)
+
+---
+
+### 2. Halaman Detail Produk & Komentar
+*(Menampilkan detail produk dan interaksi komentar antara User dan Admin)*
+![Halaman Detail dan Komentar](<img width="658" height="421" alt="image" src="https://github.com/user-attachments/assets/8645c84f-5774-4789-97fe-b4db8e39e2fe" />
+)
+
+---
+
+### 3. Halaman Panel Admin (Kelola Produk)
+*(Tabel data produk lengkap dengan fitur Tambah, Edit, dan Hapus)*
+![Halaman Panel Admin](<img width="831" height="383" alt="image" src="https://github.com/user-attachments/assets/c6f6aba9-8043-4a4b-a72e-2b84f2a5830a" />
+)
+
+---
+
+
 # ⚙️ Panduan Instalasi & Setup (Untuk Penguji)
 
 Ikuti langkah-langkah berikut untuk menjalankan aplikasi ini di komputer lokal (**localhost**).
